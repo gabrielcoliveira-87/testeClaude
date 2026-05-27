@@ -1,0 +1,8 @@
+bash
+
+mkdir -p /home/claude/user-api-final/src/{config,controllers,middlewares,repositories,routes,services,utils} /home/claude/user-api-final/prisma && echo "done"
+
+
+Output
+
+done
